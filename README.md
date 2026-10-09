@@ -45,6 +45,11 @@ Sistema informático desarrollado para la Secretaría de Juventud con el objetiv
 * Estadísticas.
 * Exportación de información.
 
+## Cómo se desarrolla (Spec-Driven Development)
+
+Las funcionalidades nuevas se escriben primero como especificación y recién después se programan.
+Las reglas del proyecto están en [`specs/constitucion.md`](specs/constitucion.md) y el método explicado paso a paso en [`specs/README.md`](specs/README.md).
+
 ## Estructura General
 
 sistema-juventud/
@@ -54,6 +59,10 @@ sistema-juventud/
 ├── back/
 
 ├── README.md
+
+├── specs/
+
+├── CLAUDE.md
 
 ├── REGLAS_NEGOCIO.md
 
